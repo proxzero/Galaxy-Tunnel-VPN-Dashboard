@@ -2,7 +2,8 @@ import React, { useEffect, useState } from 'react';
 import { Header } from './components/Header';
 import { Sidebar } from './components/Sidebar';
 import { Toast } from './components/Toast';
-import { AppProvider } from './contexts/AppContext';
+import { AppProvider, useAppContext } from './contexts/AppContext';
+import { i18n } from './i18n';
 import { Apps } from './pages/Apps';
 import { Contact } from './pages/Contact';
 import { Servers } from './pages/Servers';
@@ -35,7 +36,20 @@ const PAGE_PATHS: Record<Page, string> = {
   contact: '/contact',
 };
 
+const CANONICAL_ORIGIN = 'https://vpn.galaxy-tunnel.top';
+
+function updateMetaTag(selector: string, attrName: 'name' | 'property', attrValue: string, content: string) {
+  let el = document.head.querySelector<HTMLMetaElement>(selector);
+  if (!el) {
+    el = document.createElement('meta');
+    el.setAttribute(attrName, attrValue);
+    document.head.appendChild(el);
+  }
+  el.setAttribute('content', content);
+}
+
 function AppContent() {
+  const { language } = useAppContext();
   const [isSidebarOpen, setIsSidebarOpen] = useState(false);
   const [page, setPage] = useState<Page>(() => getPageFromPathname(window.location.pathname));
 
@@ -46,6 +60,30 @@ function AppContent() {
     window.addEventListener('popstate', handlePopState);
     return () => window.removeEventListener('popstate', handlePopState);
   }, []);
+
+  useEffect(() => {
+    const meta = i18n[language].meta[page];
+    const targetPath = PAGE_PATHS[page] || '/';
+    const canonicalUrl = `${CANONICAL_ORIGIN}${targetPath}`;
+
+    document.documentElement.lang = language;
+    document.title = meta.title;
+
+    updateMetaTag('meta[name="description"]', 'name', 'description', meta.desc);
+    updateMetaTag('meta[property="og:title"]', 'property', 'og:title', meta.title);
+    updateMetaTag('meta[property="og:description"]', 'property', 'og:description', meta.desc);
+    updateMetaTag('meta[property="og:url"]', 'property', 'og:url', canonicalUrl);
+    updateMetaTag('meta[name="twitter:title"]', 'name', 'twitter:title', meta.title);
+    updateMetaTag('meta[name="twitter:description"]', 'name', 'twitter:description', meta.desc);
+
+    let canonicalEl = document.head.querySelector<HTMLLinkElement>('link[rel="canonical"]');
+    if (!canonicalEl) {
+      canonicalEl = document.createElement('link');
+      canonicalEl.setAttribute('rel', 'canonical');
+      document.head.appendChild(canonicalEl);
+    }
+    canonicalEl.setAttribute('href', canonicalUrl);
+  }, [page, language]);
 
   const handleNavigate = (nextPage: Page) => {
     setPage(nextPage);

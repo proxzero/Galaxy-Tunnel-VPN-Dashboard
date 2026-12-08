@@ -91,7 +91,39 @@ export const i18n = {
     rateLimitError: "၁ မိနစ်အတွင်း အများဆုံး ၅ ကြိမ်သာ ထုတ်ခွင့်ရှိပါသည်။ ခေတ္တစောင့်ဆိုင်းပေးပါ။",
     rateLimitCooldown: "စက္ကန့် စောင့်ဆိုင်းပါ",
     rateLimitRemaining: "၁ မိနစ်အတွင်း ကျန်ရှိအကြိမ်ရေ:",
-    timesUnit: "ကြိမ်"
+    timesUnit: "ကြိမ်",
+    contactTelegramSection: "Telegram မှ ဆက်သွယ်ရန်",
+    contactChannelLabel: "Official Telegram Channel",
+    contactChannelDesc: "ဆာဗာအသစ်များ၊ Update များနှင့် သတင်းအချက်အလက်များ",
+    contactAdminLabel: "Admin / Developer Account",
+    contactAdminDesc: "တိုက်ရိုက် မေးမြန်းရန်နှင့် အကူအညီတောင်းခံရန်",
+    contactFacebookSection: "Facebook မှ ဆက်သွယ်ရန်",
+    contactFbProfileLabel: "Facebook Profile",
+    contactFbProfileDesc: "Sai Win Yein Tun • တိုက်ရိုက် ဆက်သွယ်ရန်",
+    contactFbShareLabel: "Facebook Link",
+    contactFbShareDesc: "Facebook မှတစ်ဆင့် ဝင်ရောက်ကြည့်ရှုရန်",
+    meta: {
+      servers: {
+        title: "Galaxy Tunnel – အခမဲ့ VLESS နှင့် Trojan Nodes",
+        desc: "VLESS နှင့် Trojan VPN node များကို အချိန်နှင့်တစ်ပြေးညီ Ping စစ်ဆေးပြီး အခမဲ့ ချိတ်ဆက်စမ်းသပ်နိုင်သော Zero-Log dashboard ဖြစ်ပါသည်။"
+      },
+      apps: {
+        title: "App များ ဒေါင်းလုဒ်ဆွဲရန် – Galaxy Tunnel",
+        desc: "Galaxy Tunnel Official Android APK (v1.1.0) နှင့် Hiddify, v2rayNG, v2RayTun VPN App များကို တိုက်ရိုက်ဒေါင်းလုဒ်ရယူပါ။"
+      },
+      sublink: {
+        title: "Sublink ဖန်တီးရန် – Galaxy Tunnel",
+        desc: "v2rayNG, Hiddify, NekoBox နှင့် Streisand အတွက် VLESS/Trojan Subscription Link နှင့် QR Code ကို တစ်ချက်နှိပ်ပြီး ဖန်တီးပါ။"
+      },
+      settings: {
+        title: "ဆက်တင်များ – Galaxy Tunnel",
+        desc: "Galaxy Tunnel ဝဘ်ဆိုဒ်၏ ဘာသာစကား (မြန်မာ/အင်္ဂလိပ်)၊ Dark/Light Theme နှင့် စာသားအရွယ်အစားများကို စိတ်ကြိုက်ပြင်ဆင်ပါ။"
+      },
+      contact: {
+        title: "ဆက်သွယ်ရန် – Galaxy Tunnel",
+        desc: "Galaxy Tunnel Official Telegram Channel၊ Admin Account နှင့် Facebook တို့မှတစ်ဆင့် အကူအညီနှင့် အကြံပြုချက်များ ပေးပို့ဆက်သွယ်နိုင်ပါသည်။"
+      }
+    }
   },
   en: {
     sidebarHeader: "Galaxy Tunnel",
@@ -185,6 +217,38 @@ export const i18n = {
     rateLimitError: "Rate limit reached: Maximum 5 generations per minute. Please wait.",
     rateLimitCooldown: "s cooldown",
     rateLimitRemaining: "Generations left this minute:",
-    timesUnit: "left"
+    timesUnit: "left",
+    contactTelegramSection: "Telegram",
+    contactChannelLabel: "Official Telegram Channel",
+    contactChannelDesc: "Server updates, announcements & community news",
+    contactAdminLabel: "Admin / Developer Account",
+    contactAdminDesc: "Direct support, questions & feedback",
+    contactFacebookSection: "Facebook",
+    contactFbProfileLabel: "Facebook Profile",
+    contactFbProfileDesc: "Sai Win Yein Tun • Connect on Facebook",
+    contactFbShareLabel: "Facebook Link",
+    contactFbShareDesc: "Open official Facebook share link",
+    meta: {
+      servers: {
+        title: "Galaxy Tunnel – Free VLESS & Trojan Nodes",
+        desc: "Free testing dashboard for high-speed VLESS & Trojan VPN nodes with real-time ping checks, QR codes, and strict zero-log privacy."
+      },
+      apps: {
+        title: "Download Apps – Galaxy Tunnel",
+        desc: "Download the official Galaxy Tunnel Android APK (v1.1.0) along with Hiddify, v2rayNG, and v2RayTun clients for Android, iOS, and desktop."
+      },
+      sublink: {
+        title: "Sublink Generator – Galaxy Tunnel",
+        desc: "Generate clean subscription links and high-resolution QR codes for v2rayNG, Hiddify, NekoBox, or Streisand in one click."
+      },
+      settings: {
+        title: "Settings – Galaxy Tunnel",
+        desc: "Customize your Galaxy Tunnel dashboard language, light or dark theme, text size, and icon preferences."
+      },
+      contact: {
+        title: "Contact – Galaxy Tunnel",
+        desc: "Reach the Galaxy Tunnel team via our official Telegram Channel, direct Telegram support, or Facebook for help and feedback."
+      }
+    }
   }
 };
