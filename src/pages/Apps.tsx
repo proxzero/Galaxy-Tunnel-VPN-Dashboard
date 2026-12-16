@@ -1,10 +1,10 @@
-import { Download, ShieldCheck, FileCheck2, CheckCircle2, Smartphone, KeyRound, Share2, ExternalLink, Sparkles } from 'lucide-react';
+import { Download, ShieldCheck, FileCheck2, CheckCircle2, Smartphone, KeyRound, Share2, ExternalLink, Sparkles, Zap, QrCode, Globe, Filter, Cpu, Terminal } from 'lucide-react';
 import React, { useState } from 'react';
 import { useAppContext } from '../contexts/AppContext';
 import { i18n } from '../i18n';
 
 const GALAXY_DIRECT_APK_URL =
-  'https://www.mediafire.com/file/um1kjyec4k6ige9/Galaxy_Tunnel_V1.1.0.apk/file?dkey=r8bdrkoexbv&r=1508';
+  'https://www.mediafire.com/file/um1kjyec4k6ige9/Galaxy_Tunnel_V1.1.0.apk/file?dkey=cl7oe083dch&r=1667';
 const GALAXY_MIRROR_URL =
   'https://www.mediafire.com/file/um1kjyec4k6ige9/Galaxy_Tunnel_V1.1.0.apk/file';
 
@@ -130,6 +130,74 @@ export function Apps() {
             <p className="text-sm text-stone-600 dark:text-stone-300 mb-4 leading-relaxed font-medium">
               {t.officialAppDesc}
             </p>
+
+            {/* v1.1.0 Feature Highlights */}
+            <div className="mb-4">
+              <div className="text-[11px] font-extrabold uppercase tracking-wider text-sky-600 dark:text-cyan-400 mb-2.5">
+                {t.officialFeaturesTitle}
+              </div>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                <div className="flex items-start gap-2.5 p-2.5 rounded-xl bg-stone-50 dark:bg-white/[0.04] border border-stone-200/70 dark:border-white/10">
+                  <div className="w-7 h-7 rounded-lg bg-sky-500/10 text-sky-600 dark:text-sky-400 flex items-center justify-center shrink-0 mt-0.5">
+                    <Zap className="w-4 h-4" />
+                  </div>
+                  <div className="min-w-0">
+                    <div className="text-xs font-bold text-stone-800 dark:text-stone-100 leading-snug">{t.officialFeat1Title}</div>
+                    <div className="text-[11px] text-stone-500 dark:text-stone-400 leading-snug mt-0.5">{t.officialFeat1Desc}</div>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-2.5 p-2.5 rounded-xl bg-stone-50 dark:bg-white/[0.04] border border-stone-200/70 dark:border-white/10">
+                  <div className="w-7 h-7 rounded-lg bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 flex items-center justify-center shrink-0 mt-0.5">
+                    <QrCode className="w-4 h-4" />
+                  </div>
+                  <div className="min-w-0">
+                    <div className="text-xs font-bold text-stone-800 dark:text-stone-100 leading-snug">{t.officialFeat2Title}</div>
+                    <div className="text-[11px] text-stone-500 dark:text-stone-400 leading-snug mt-0.5">{t.officialFeat2Desc}</div>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-2.5 p-2.5 rounded-xl bg-stone-50 dark:bg-white/[0.04] border border-stone-200/70 dark:border-white/10">
+                  <div className="w-7 h-7 rounded-lg bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 flex items-center justify-center shrink-0 mt-0.5">
+                    <Globe className="w-4 h-4" />
+                  </div>
+                  <div className="min-w-0">
+                    <div className="text-xs font-bold text-stone-800 dark:text-stone-100 leading-snug">{t.officialFeat3Title}</div>
+                    <div className="text-[11px] text-stone-500 dark:text-stone-400 leading-snug mt-0.5">{t.officialFeat3Desc}</div>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-2.5 p-2.5 rounded-xl bg-stone-50 dark:bg-white/[0.04] border border-stone-200/70 dark:border-white/10">
+                  <div className="w-7 h-7 rounded-lg bg-teal-500/10 text-teal-600 dark:text-teal-400 flex items-center justify-center shrink-0 mt-0.5">
+                    <Filter className="w-4 h-4" />
+                  </div>
+                  <div className="min-w-0">
+                    <div className="text-xs font-bold text-stone-800 dark:text-stone-100 leading-snug">{t.officialFeat4Title}</div>
+                    <div className="text-[11px] text-stone-500 dark:text-stone-400 leading-snug mt-0.5">{t.officialFeat4Desc}</div>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-2.5 p-2.5 rounded-xl bg-stone-50 dark:bg-white/[0.04] border border-stone-200/70 dark:border-white/10">
+                  <div className="w-7 h-7 rounded-lg bg-purple-500/10 text-purple-600 dark:text-purple-400 flex items-center justify-center shrink-0 mt-0.5">
+                    <Cpu className="w-4 h-4" />
+                  </div>
+                  <div className="min-w-0">
+                    <div className="text-xs font-bold text-stone-800 dark:text-stone-100 leading-snug">{t.officialFeat5Title}</div>
+                    <div className="text-[11px] text-stone-500 dark:text-stone-400 leading-snug mt-0.5">{t.officialFeat5Desc}</div>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-2.5 p-2.5 rounded-xl bg-stone-50 dark:bg-white/[0.04] border border-stone-200/70 dark:border-white/10">
+                  <div className="w-7 h-7 rounded-lg bg-amber-500/10 text-amber-600 dark:text-amber-400 flex items-center justify-center shrink-0 mt-0.5">
+                    <Terminal className="w-4 h-4" />
+                  </div>
+                  <div className="min-w-0">
+                    <div className="text-xs font-bold text-stone-800 dark:text-stone-100 leading-snug">{t.officialFeat6Title}</div>
+                    <div className="text-[11px] text-stone-500 dark:text-stone-400 leading-snug mt-0.5">{t.officialFeat6Desc}</div>
+                  </div>
+                </div>
+              </div>
+            </div>
 
             {/* Essential APK Specifications (from APK Info) */}
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 mb-4">
